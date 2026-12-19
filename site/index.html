@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulk Warranty Checker — Official Page</title>
+  <meta name="description" content="Windows 11 desktop utility that checks hardware warranty start and end dates in bulk across Dell, Lenovo, HP, Acer, and Apple using Playwright Chromium.">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111b2e;
+      --surface-alt: #16233b;
+      --border: #243554;
+      --text: #e6eefc;
+      --muted: #9eb0cf;
+      --accent: #38bdf8;
+      --accent-strong: #0ea5e9;
+      --warn-bg: #2a2110;
+      --warn-border: #854d0e;
+      --warn-text: #fde68a;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #0f1b30 0%, var(--bg) 100%);
+      padding: 56px 0 44px;
+    }
+    .badge {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 2.35rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 720px; margin: 0 0 26px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn.primary {
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+      color: #06131f;
+    }
+    .btn:hover { text-decoration: none; filter: brightness(1.08); }
+    main { padding: 40px 0 60px; }
+    section { margin-bottom: 44px; }
+    h2 { font-size: 1.45rem; margin: 0 0 14px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; color: #f8fafc; }
+    .card p { margin: 0; font-size: 0.93rem; color: var(--muted); }
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 0.92rem;
+    }
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface-alt); color: #f1f5f9; font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    .hash { font-family: var(--mono); font-size: 0.78rem; word-break: break-all; color: var(--muted); }
+    pre {
+      background: #070d18;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.86rem;
+      color: #cfe4ff;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">v0.1.0 · SemVer · Windows 11 x64</span>
+      <h1>Bulk Warranty Checker</h1>
+      <p class="lead">
+        Desktop utility for IT teams and asset managers to look up hardware warranty start and end dates
+        across <strong>Dell</strong>, <strong>Lenovo</strong>, <strong>HP</strong>, <strong>Acer</strong>, and <strong>Apple</strong>
+        from CSV inventories using bundled Playwright Chromium — with no paid APIs and no fabricated dates.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#downloads">Downloads &amp; Checksums</a>
+        <a class="btn" href="#verify">Verify Before Running</a>
+        <a class="btn" href="https://github.com/Harish020904">GitHub Profile</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>5 Official Vendor Portals</h3>
+          <p>Direct lookups against Dell, Lenovo, HP, Acer (APN India primary), and Apple using a visible Playwright Chromium session.</p>
+        </div>
+        <div class="card">
+          <h3>Messy CSV Resilient</h3>
+          <p>Handles blank brand columns, corporate suffix normalization, comma-joined serials, and local asset-tag filtering.</p>
+        </div>
+        <div class="card">
+          <h3>Resume &amp; Safe Storage</h3>
+          <p>Atomic per-serial checkpoints (<code>warranty_checkpoint.json</code>). Installed builds store logs and state in <code>%LOCALAPPDATA%</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Honest Results Only</h3>
+          <p>Returns real vendor dates in <code>dd-mm-yyyy</code> (UTF-8 with BOM), pauses for human CAPTCHAs with a Skip option, and never guesses dates.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <h2>Releases &amp; Deliverables (v0.1.0)</h2>
+      <div class="notice">
+        <strong>Pre-release Security Status — Claim Level <code>L0</code>:</strong>
+        Current local <code>v0.1.0</code> binaries are unsigned (<code>NotSigned</code>) until CI code signing and tag-based GitHub Actions releases are configured.
+        Always verify SHA-256 checksums before running.
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Artifact</th>
+            <th>Format</th>
+            <th>Target OS</th>
+            <th>SHA-256</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>BulkWarrantyChecker-0.1.0.msi</strong></td>
+            <td>WiX v7 Enterprise MSI</td>
+            <td>Windows 11 x64 (Build 22000+)</td>
+            <td class="hash">06855c8a7db8b3a5df1c96e1487a6b9f3c609e43655c449762507529615669b0</td>
+          </tr>
+          <tr>
+            <td><strong>BulkWarrantyChecker-0.1.0-Setup.exe</strong></td>
+            <td>Inno Setup 6 Wizard</td>
+            <td>Windows 11 x64 (Build 22000+)</td>
+            <td class="hash">0f27692d28ec2b08f5398f546c23879c163ad811aeab2459f34b28d861f25b0c</td>
+          </tr>
+          <tr>
+            <td><strong>BulkWarrantyChecker-0.1.0-Portable.zip</strong></td>
+            <td>Portable Zero-Install Archive</td>
+            <td>Windows 11 x64</td>
+            <td class="hash">57bb83d8918260455db68f6cabfbd07436c7da864097c20c23ece9a71739898b</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="verify">
+      <h2>Verify Before You Run</h2>
+      <p>Before launching an installer or portable archive on Windows 11:</p>
+      <ol>
+        <li>Right-click the <code>.msi</code> or <code>.exe</code> &rarr; <strong>Properties</strong> &rarr; <strong>Digital Signatures</strong> and confirm status &amp; signer name once signed CI releases are published.</li>
+        <li>Compare the file's SHA-256 hash against the table above (or <code>SHA256SUMS.txt</code>):</li>
+      </ol>
+      <pre><code>Get-FileHash -Algorithm SHA256 .\BulkWarrantyChecker-0.1.0.msi
+Get-FileHash -Algorithm SHA256 .\BulkWarrantyChecker-0.1.0-Setup.exe
+Get-FileHash -Algorithm SHA256 .\BulkWarrantyChecker-0.1.0-Portable.zip</code></pre>
+      <p>For full attestation verification steps and SmartScreen guidance, see <code>docs/security/VERIFY.md</code> in the repository.</p>
+    </section>
+
+    <section id="security">
+      <h2>Security &amp; Architecture</h2>
+      <p>
+        Release verification is enforced fail-closed via <code>scripts/security-check.ps1</code> against documented security requirements
+        (<code>docs/security/requirements.md</code> and <code>docs/security/checks.md</code>). Every runtime lookup enforces HTTPS-only vendor endpoints,
+        CSV formula-injection neutralization, and restricted Windows DLL loading (<code>SetDefaultDllDirectories</code>).
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <span>Bulk Warranty Checker v0.1.0</span>
+        <span>·</span>
+        <span>Strict Semantic Versioning (<code>MAJOR.MINOR.PATCH</code>)</span>
+        <span>·</span>
+        <span>License: <code>UNKNOWN</code> (pending maintainer selection)</span>
+      </div>
+      <div>Hosted via GitHub Pages from <code>site/</code>. Security disclosures: see <code>SECURITY.md</code> in the repository.</div>
+    </div>
+  </footer>
+</body>
+</html>
