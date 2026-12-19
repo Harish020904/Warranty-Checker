@@ -1,0 +1,521 @@
+{
+    "product":  "Bulk Warranty Checker",
+    "version":  "0.1.0",
+    "generated_utc":  "2026-12-19T10:06:26Z",
+    "commit":  "NO-COMMITS",
+    "runner":  "local/NTSHO0006875",
+    "tier_scope":  "all",
+    "config_error":  null,
+    "claim_level":  "L0",
+    "summary":  {
+                    "tier1_passed":  6,
+                    "tier1_applicable":  26,
+                    "tier2_passed":  5,
+                    "tier2_applicable":  19,
+                    "manual_pending":  9
+                },
+    "standards_verdicts":  [
+                               {
+                                   "standard":  "Microsoft Authenticode",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-SIGN-01, CHK-SIGN-02, CHK-SIGN-03, CHK-SIGN-06"
+                               },
+                               {
+                                   "standard":  "CA/B Code Signing BR (key and cert rules)",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-SIGN-03, CHK-SIGN-04, CHK-SIGN-07"
+                               },
+                               {
+                                   "standard":  "RFC 3161 timestamping",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-SIGN-02"
+                               },
+                               {
+                                   "standard":  "Microsoft SDL (binary hardening)",
+                                   "verdict":  "Partial (3 of 5)",
+                                   "checks":  "CHK-BIN-01, CHK-BIN-02, CHK-BIN-03, CHK-BIN-04, CHK-BIN-05"
+                               },
+                               {
+                                   "standard":  "NIST SSDF (SP 800-218)",
+                                   "verdict":  "Partial (4 of 15)",
+                                   "checks":  "CHK-SDEV-01, CHK-SDEV-02, CHK-SDEV-03, CHK-SDEV-04, CHK-SDEV-05, CHK-SDEV-06, CHK-DEP-01, CHK-DEP-02, CHK-DEP-03, CHK-DEP-04, CHK-DEP-05, CHK-BLD-01, CHK-BLD-02, CHK-BLD-03, CHK-BLD-04"
+                               },
+                               {
+                                   "standard":  "SLSA Build L2",
+                                   "verdict":  "Partial (2 of 4)",
+                                   "checks":  "CHK-BLD-01, CHK-BLD-02, CHK-BLD-03, CHK-SIGN-05"
+                               },
+                               {
+                                   "standard":  "CWE Top 25 coverage",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-SDEV-02"
+                               },
+                               {
+                                   "standard":  "SBOM (CycloneDX)",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-DEP-03"
+                               },
+                               {
+                                   "standard":  "Installer hygiene baseline",
+                                   "verdict":  "Partial (1 of 7)",
+                                   "checks":  "CHK-PKG-01, CHK-PKG-02, CHK-PKG-03, CHK-PKG-04, CHK-PKG-05, CHK-PKG-06, CHK-PKG-07, CHK-PKG-08, CHK-PKG-09"
+                               },
+                               {
+                                   "standard":  "Malware / reputation baseline",
+                                   "verdict":  "Not met",
+                                   "checks":  "CHK-MAL-01, CHK-MAL-02"
+                               },
+                               {
+                                   "standard":  "ISO/IEC 15408 / IC3S, STQC, CERT-In",
+                                   "verdict":  "Not met (always manual; 0 of 3 obtained)",
+                                   "checks":  "CHK-EXT-01, CHK-EXT-02, CHK-EXT-03"
+                               }
+                           ],
+    "checks":  [
+                   {
+                       "id":  "CHK-SIGN-01",
+                       "req":  "SIGN-01",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "security/config.json",
+                       "notes":  "releases/BulkWarrantyChecker-0.1.0.msi: Authenticode Status=NotSigned; releases/BulkWarrantyChecker-0.1.0-Setup.exe: Authenticode Status=NotSigned; dist/WarrantyChecker/WarrantyChecker.exe: Authenticode Status=NotSigned"
+                   },
+                   {
+                       "id":  "CHK-SIGN-02",
+                       "req":  "SIGN-02",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "",
+                       "notes":  "releases/BulkWarrantyChecker-0.1.0.msi: no RFC 3161 TimeStamperCertificate (NotSigned); releases/BulkWarrantyChecker-0.1.0-Setup.exe: no RFC 3161 TimeStamperCertificate (NotSigned); dist/WarrantyChecker/WarrantyChecker.exe: no RFC 3161 TimeStamperCertificate (NotSigned)"
+                   },
+                   {
+                       "id":  "CHK-SIGN-03",
+                       "req":  "SIGN-03",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "security/config.json",
+                       "notes":  "security/config.json publisher is \u0027UNKNOWN\u0027 (legal publisher name not configured); releases/BulkWarrantyChecker-0.1.0.msi: no SignerCertificate (NotSigned); releases/BulkWarrantyChecker-0.1.0-Setup.exe: no SignerCertificate (NotSigned); dist/WarrantyChecker/WarrantyChecker.exe: no SignerCertificate (NotSigned)"
+                   },
+                   {
+                       "id":  "CHK-SIGN-04",
+                       "req":  "SIGN-04",
+                       "tier":  1,
+                       "status":  "MANUAL",
+                       "evidence":  ".github/workflows/security.yml",
+                       "notes":  "No .pfx/.p12/PRIVATE KEY in repo or workflows; release signing HSM/cloud custody is placeholder/TBD and requires custody proof"
+                   },
+                   {
+                       "id":  "CHK-SIGN-05",
+                       "req":  "SIGN-05",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  ".github/workflows/security.yml",
+                       "notes":  "Job \u0027sign-and-release\u0027 is tag-gated, depends on [tests, secrets-and-sast, dependency-and-sbom, build-and-verify], and targets environment \u0027release\u0027"
+                   },
+                   {
+                       "id":  "CHK-SIGN-06",
+                       "req":  "SIGN-06",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "",
+                       "notes":  "releases/BulkWarrantyChecker-0.1.0.msi: installer signature Status=NotSigned; releases/BulkWarrantyChecker-0.1.0-Setup.exe: installer signature Status=NotSigned; Unsigned 1st-party inner PEs: dist/WarrantyChecker/WarrantyChecker.exe; 19 inner _internal/ PEs are unsigned/invalid"
+                   },
+                   {
+                       "id":  "CHK-SIGN-07",
+                       "req":  "SIGN-07",
+                       "tier":  2,
+                       "status":  "FAIL",
+                       "evidence":  "",
+                       "notes":  "releases/BulkWarrantyChecker-0.1.0.msi: unsigned (no SignerCertificate); releases/BulkWarrantyChecker-0.1.0-Setup.exe: unsigned (no SignerCertificate); dist/WarrantyChecker/WarrantyChecker.exe: unsigned (no SignerCertificate)"
+                   },
+                   {
+                       "id":  "CHK-BIN-01",
+                       "req":  "BIN-01",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  "security/evidence/0.1.0/pe-check.json",
+                       "notes":  "All native PEs have DYNAMIC_BASE, NX_COMPAT, and x64 HIGH_ENTROPY_VA (1st-party 2/2 PASS, 3rd-party 46/46 PASS)"
+                   },
+                   {
+                       "id":  "CHK-BIN-02",
+                       "req":  "BIN-02",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "security/evidence/0.1.0/pe-check.json",
+                       "notes":  "Missing GUARD_CF: 1st-party 1/2 PASS (1 FAIL); 3rd-party 19/46 PASS (27 FAIL). Sample: releases/BulkWarrantyChecker-0.1.0-Setup.exe (first_party/x86), dist/WarrantyChecker/_internal/_asyncio.pyd (third_party/x64), dist/WarrantyChecker/_internal/_bz2.pyd (third_party/x64), dist/WarrantyChecker/_internal/_ctypes.pyd (third_party/x64), dist/WarrantyChecker/_internal/_decimal.pyd (third_party/x64), dist/WarrantyChecker/_internal/_hashlib.pyd (third_party/x64)"
+                   },
+                   {
+                       "id":  "CHK-BIN-03",
+                       "req":  "BIN-03",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  "security/evidence/0.1.0/pe-check.json",
+                       "notes":  "0 W^X sections across 48 PE files"
+                   },
+                   {
+                       "id":  "CHK-BIN-04",
+                       "req":  "BIN-04",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "binskim not installed in PATH or standard directories"
+                   },
+                   {
+                       "id":  "CHK-BIN-05",
+                       "req":  "BIN-05",
+                       "tier":  2,
+                       "status":  "PASS",
+                       "evidence":  "security/evidence/0.1.0/pe-check.json",
+                       "notes":  "0 personal/build-machine C:\\Users\\ path leaks across 48 PE files"
+                   },
+                   {
+                       "id":  "CHK-SDEV-01",
+                       "req":  "SDEV-01",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "gitleaks not installed in PATH or standard directories"
+                   },
+                   {
+                       "id":  "CHK-SDEV-02",
+                       "req":  "SDEV-02",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "semgrep not installed in PATH or standard directories"
+                   },
+                   {
+                       "id":  "CHK-SDEV-03",
+                       "req":  "SDEV-03",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "gh CLI not installed in PATH or standard directories"
+                   },
+                   {
+                       "id":  "CHK-SDEV-04",
+                       "req":  "SDEV-04",
+                       "tier":  2,
+                       "status":  "FAIL",
+                       "evidence":  "SECURITY.md",
+                       "notes":  "private security contact channel is TBD/UNKNOWN or missing"
+                   },
+                   {
+                       "id":  "CHK-SDEV-05",
+                       "req":  "SDEV-05",
+                       "tier":  2,
+                       "status":  "PASS",
+                       "evidence":  "docs/security/THREAT_MODEL.md",
+                       "notes":  "All 4 required threat model headings present (Assets, Trust Boundaries, Threats, Mitigations)"
+                   },
+                   {
+                       "id":  "CHK-SDEV-06",
+                       "req":  "SDEV-06",
+                       "tier":  2,
+                       "status":  "MANUAL",
+                       "evidence":  "security/waivers.md",
+                       "notes":  "Pending manual reviewer sign-off for external input validation (CSV, vendors.json, CLI args, env vars, vendor responses)"
+                   },
+                   {
+                       "id":  "CHK-DEP-01",
+                       "req":  "DEP-01",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  "requirements.txt",
+                       "notes":  "pip install --dry-run --ignore-installed --require-hashes succeeded for requirements.txt + requirements-dev.txt"
+                   },
+                   {
+                       "id":  "CHK-DEP-02",
+                       "req":  "DEP-02",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Missing vulnerability scanner(s): osv-scanner, pip-audit"
+                   },
+                   {
+                       "id":  "CHK-DEP-03",
+                       "req":  "DEP-03",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Missing SBOM tool(s): syft, cyclonedx"
+                   },
+                   {
+                       "id":  "CHK-DEP-04",
+                       "req":  "DEP-04",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "trivy not installed in PATH or standard directories (also note: repo LICENSE file missing / product license is \u0027UNKNOWN\u0027)"
+                   },
+                   {
+                       "id":  "CHK-DEP-05",
+                       "req":  "DEP-05",
+                       "tier":  2,
+                       "status":  "PASS",
+                       "evidence":  ".github/workflows/security.yml",
+                       "notes":  "All 18 workflow uses: references are pinned to 40-char commit SHAs"
+                   },
+                   {
+                       "id":  "CHK-BLD-01",
+                       "req":  "BLD-01",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  ".github/workflows/security.yml",
+                       "notes":  "Workflow rules verified, but current run/artifacts are local (not a CI tagged build on refs/tags/*)"
+                   },
+                   {
+                       "id":  "CHK-BLD-02",
+                       "req":  "BLD-02",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "gh CLI not installed for attestation verification"
+                   },
+                   {
+                       "id":  "CHK-BLD-03",
+                       "req":  "BLD-03",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  "security/evidence/0.1.0/SHA256SUMS.txt",
+                       "notes":  "Generated and re-verified SHA-256 for 4 artifact(s)"
+                   },
+                   {
+                       "id":  "CHK-BLD-04",
+                       "req":  "BLD-04",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Dual clean-runner unsigned build hash manifests (repro-build-1.sha256, repro-build-2.sha256) not present"
+                   },
+                   {
+                       "id":  "CHK-PKG-01",
+                       "req":  "PKG-01",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Clean VM/Sandbox silent install evidence not present at security/evidence/0.1.0/pkg-vm/install.log (local dev-host installer/qa_logs exist, but clean VM/Sandbox evidence is required)"
+                   },
+                   {
+                       "id":  "CHK-PKG-02",
+                       "req":  "PKG-02",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Clean VM/Sandbox pre/post-uninstall snapshot diff not present at security/evidence/0.1.0/pkg-vm/uninstall-diff.txt"
+                   },
+                   {
+                       "id":  "CHK-PKG-03",
+                       "req":  "PKG-03",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Installer file-manifest diff \u0026 outbound network capture not present at security/evidence/0.1.0/pkg-vm/install-network-and-files.txt"
+                   },
+                   {
+                       "id":  "CHK-PKG-04",
+                       "req":  "PKG-04",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "App not currently installed at \u0027C:\\Program Files\\Bulk Warranty Checker\u0027 and no clean-VM icacls capture present"
+                   },
+                   {
+                       "id":  "CHK-PKG-05",
+                       "req":  "PKG-05",
+                       "tier":  1,
+                       "status":  "N/A",
+                       "evidence":  "security/product-facts.md",
+                       "notes":  "Bulk Warranty Checker installs no Windows service, kernel driver, or scheduled task."
+                   },
+                   {
+                       "id":  "CHK-PKG-06",
+                       "req":  "PKG-06",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "msival2.exe / darice.cub (Windows SDK) not installed"
+                   },
+                   {
+                       "id":  "CHK-PKG-07",
+                       "req":  "PKG-07",
+                       "tier":  2,
+                       "status":  "PASS",
+                       "evidence":  "security/evidence/0.1.0/pe-check.json",
+                       "notes":  "App runs asInvoker; MSI (perMachine) \u0026 Setup.exe (PrivilegesRequired=admin) elevate only for Program Files install"
+                   },
+                   {
+                       "id":  "CHK-PKG-08",
+                       "req":  "PKG-08",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Upgrade N -\u003e N+1 test evidence not present at security/evidence/0.1.0/pkg-vm/upgrade-n-to-n1.log"
+                   },
+                   {
+                       "id":  "CHK-PKG-09",
+                       "req":  "PKG-09",
+                       "tier":  2,
+                       "status":  "N/A",
+                       "evidence":  "security/product-facts.md",
+                       "notes":  "Bulk Warranty Checker has no auto-update mechanism in the application or installers."
+                   },
+                   {
+                       "id":  "CHK-RUN-01",
+                       "req":  "RUN-01",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "gitleaks not installed to scan extracted build payload"
+                   },
+                   {
+                       "id":  "CHK-RUN-02",
+                       "req":  "RUN-02",
+                       "tier":  1,
+                       "status":  "PASS",
+                       "evidence":  "",
+                       "notes":  "Static TLS validation scan clean (0 cert-bypass or http:// fallbacks across 29 files). Dynamic nmap ssl-enum-ciphers N/A (app opens 0 inbound listening ports per product-facts.md)"
+                   },
+                   {
+                       "id":  "CHK-RUN-03",
+                       "req":  "RUN-03",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "No runtime warranty_checker.log found (run app main flows with debug logging off and on, then capture logs)"
+                   },
+                   {
+                       "id":  "CHK-RUN-04",
+                       "req":  "RUN-04",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Per-user runtime data directory \u0027C:\\Users\\Administrator\\AppData\\Local\\Bulk Warranty Checker\u0027 does not exist yet"
+                   },
+                   {
+                       "id":  "CHK-RUN-05",
+                       "req":  "RUN-05",
+                       "tier":  2,
+                       "status":  "NOT RUN",
+                       "evidence":  "",
+                       "notes":  "Standard (non-admin) user runtime execution test not recorded at security/evidence/0.1.0/run-05-standard-user.json"
+                   },
+                   {
+                       "id":  "CHK-MAL-01",
+                       "req":  "MAL-01",
+                       "tier":  1,
+                       "status":  "NOT RUN",
+                       "evidence":  "security/evidence/0.1.0/defender-scan.log",
+                       "notes":  "MpCmdRun.exe failed with hr=0x80004005 (WinDefend service is Stopped; Defender scanning disabled on host)"
+                   },
+                   {
+                       "id":  "CHK-MAL-02",
+                       "req":  "MAL-02",
+                       "tier":  2,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "Pending clean Windows VM download test with SmartScreen enabled and Digital Signatures screenshot"
+                   },
+                   {
+                       "id":  "CHK-MAL-03",
+                       "req":  "MAL-03",
+                       "tier":  2,
+                       "status":  "MANUAL",
+                       "evidence":  "security/waivers.md",
+                       "notes":  "Conditional manual portal submission if CHK-MAL-01 or users report Defender/SmartScreen false-positive flags"
+                   },
+                   {
+                       "id":  "CHK-DIST-01",
+                       "req":  "DIST-01",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "",
+                       "notes":  "Exception: The remote server returned an error: (403) Forbidden."
+                   },
+                   {
+                       "id":  "CHK-DIST-02",
+                       "req":  "DIST-02",
+                       "tier":  1,
+                       "status":  "FAIL",
+                       "evidence":  "",
+                       "notes":  "Exception: The remote server returned an error: (403) Forbidden."
+                   },
+                   {
+                       "id":  "CHK-DIST-03",
+                       "req":  "DIST-03",
+                       "tier":  2,
+                       "status":  "PASS",
+                       "evidence":  "docs/security/VERIFY.md",
+                       "notes":  "All 4 verification topics present (Digital Signatures tab, signer name, Get-FileHash, gh attestation verify)"
+                   },
+                   {
+                       "id":  "CHK-EXT-01",
+                       "req":  "EXT-01",
+                       "tier":  3,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "MANUAL (not obtained): no issued Common Criteria (ISO/IEC 15408) / IC3S certificate/report in security/evidence/external/"
+                   },
+                   {
+                       "id":  "CHK-EXT-02",
+                       "req":  "EXT-02",
+                       "tier":  3,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "MANUAL (not obtained): no issued STQC (MeitY) certificate/report in security/evidence/external/"
+                   },
+                   {
+                       "id":  "CHK-EXT-03",
+                       "req":  "EXT-03",
+                       "tier":  3,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "MANUAL (not obtained): no issued CERT-In empanelled VAPT certificate/report in security/evidence/external/"
+                   },
+                   {
+                       "id":  "CHK-EXT-04",
+                       "req":  "EXT-04",
+                       "tier":  3,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "MANUAL (not obtained): no issued Independent penetration test certificate/report in security/evidence/external/"
+                   },
+                   {
+                       "id":  "CHK-EXT-05",
+                       "req":  "EXT-05",
+                       "tier":  3,
+                       "status":  "MANUAL",
+                       "evidence":  "",
+                       "notes":  "MANUAL (not obtained): no issued Microsoft Store / WACK certification certificate/report in security/evidence/external/"
+                   }
+               ],
+    "waivers":  [
+
+                ],
+    "artifacts":  [
+                      {
+                          "name":  "releases/BulkWarrantyChecker-0.1.0.msi",
+                          "sha256":  "06855c8a7db8b3a5df1c96e1487a6b9f3c609e43655c449762507529615669b0",
+                          "signer":  "NotSigned (NotSigned)",
+                          "timestamp":  "None"
+                      },
+                      {
+                          "name":  "releases/BulkWarrantyChecker-0.1.0-Setup.exe",
+                          "sha256":  "0f27692d28ec2b08f5398f546c23879c163ad811aeab2459f34b28d861f25b0c",
+                          "signer":  "NotSigned (NotSigned)",
+                          "timestamp":  "None"
+                      },
+                      {
+                          "name":  "releases/BulkWarrantyChecker-0.1.0-Portable.zip",
+                          "sha256":  "57bb83d8918260455db68f6cabfbd07436c7da864097c20c23ece9a71739898b",
+                          "signer":  "N/A (archive)",
+                          "timestamp":  "N/A"
+                      },
+                      {
+                          "name":  "dist/WarrantyChecker/WarrantyChecker.exe",
+                          "sha256":  "67fc05ffdc7cf92a4cc4c1848cad9c3ab416e315131dc82d1c7781c0438776ff",
+                          "signer":  "NotSigned (NotSigned)",
+                          "timestamp":  "None"
+                      }
+                  ]
+}

@@ -1,0 +1,128 @@
+{
+  "min_delay_sec": 3,
+  "max_delay_sec": 8,
+  "max_retries": 2,
+  "consecutive_failure_limit": 4,
+  "timeouts": {
+    "page_load_ms": 30000,
+    "selector_ms": 15000,
+    "response_ms": 20000,
+    "captcha_wait_ms": 300000
+  },
+  "browser": {
+    "channel": "chromium",
+    "headless": false
+  },
+  "vendors": {
+    "Dell": {
+      "enabled": true,
+      "url": "https://www.dell.com/support/contractservices/en-in/",
+      "date_format": "%B %d, %Y",
+      "selectors": {
+        "serial_input": "#homemfe-dropdown-input",
+        "submit_button": "#btnSubmit",
+        "cookie_accept": "#onetrust-accept-btn-handler",
+        "cookie_banner": "#onetrust-banner-sdk",
+        "error_message": "#divValMsgEntryError:not(.dds__message-bar--hide), #spanValMsgEntryError",
+        "unauth_message": "#divUnAuthMsgEntryError:not(.dds__message-bar--hide), #spanUnAuthMsgEntryError",
+        "product_id_prompt": "[data-testid*='product-id' i], input[name*='productid' i], input[id*='productid' i]",
+        "warranty_card": "#mfe-productdetails, #divSupportSvcProduct",
+        "warranty_name": "#warrantydisplaytext",
+        "warranty_status": "#warrantystatusenddatetext, #warrantystatustextdate",
+        "captcha_indicator": "iframe[src*='captcha' i], iframe[src*='recaptcha' i], iframe[src*='hcaptcha' i], iframe[src*='turnstile' i], .g-recaptcha, .h-captcha, #sec-if-cpt-container, #px-captcha, #challenge-running, #cf-challenge-running"
+      },
+      "api_endpoints": {
+        "af": "https://www.dell.com/support/contractservices/en-in/af",
+        "encvalue": "https://www.dell.com/support/components/detectproduct/encvalue",
+        "contractservices_api": "https://www.dell.com/support/contractservices/en-in/entitlement/contractservicesapi/v1",
+        "validate_asset": "https://www.dell.com/support/assetdiscovery/en-in/validate/asset",
+        "product_details": "https://www.dell.com/support/home/en-in/product-support/servicetag/{serial}/warranty"
+      }
+    },
+    "Lenovo": {
+      "enabled": true,
+      "url": "https://pcsupport.lenovo.com/in/en/warranty-lookup",
+      "date_format": "",
+      "selectors": {
+        "serial_input_wrapper": ".three_link_search_input .button-placeholder__wrapper",
+        "serial_input": ".three_link_search_input input.button-placeholder__input",
+        "submit_button": ".three_link_search_input button.basic-search__suffix-btn",
+        "error_message": "p.basic-search__error-msg",
+        "warranty_card": "#app-psp-warranty, .psp-warranty__wrapper",
+        "warranty_history_cell": ".warranty-sheet__cell",
+        "warranty_expand_btn": ".warranty-sheet__cell .detail-title i[aria-expanded='false']:visible",
+        "basic_warranty_root": ".warranty-lookup__wrapper",
+        "multiple_mt_picker": ".multiple-mt-result, [class*='multiple-mt'], [class*='multi-product']",
+        "cookie_accept": "#onetrust-accept-btn-handler, .truste_popframe .call",
+        "captcha_indicator": "iframe[src*='captcha' i], iframe[src*='recaptcha' i], iframe[src*='hcaptcha' i], iframe[src*='turnstile' i], .g-recaptcha, .h-captcha, #challenge-running, #cf-challenge-running"
+      },
+      "api_endpoints": {
+        "get_products": "/api/v4/mse/getproducts",
+        "get_ibase_info": "/api/v4/upsell/redport/getIbaseInfo",
+        "available_services": "/api/v4/upsell/redport/availableservices",
+        "get_warranty_and_repair": "/api/v4/warranty/getwarrantyandrepair"
+      }
+    },
+    "HP": {
+      "enabled": true,
+      "url": "https://support.hp.com/in-en/check-warranty",
+      "date_format": "%B %d, %Y",
+      "selectors": {
+        "serial_input": "#inputtextpfinder",
+        "submit_button": "button.submitBtn, #FindMyProduct, #FindMyProductNumber",
+        "product_id_input": "input[formcontrolname='productNumber']",
+        "product_id_prompt": ".field-info.errorTxt.is-invalid-field, input[formcontrolname='productNumber']",
+        "error_message": ".errorTitle, .field-info.errorTxt",
+        "service_unavailable_modal": ".error-modal-container, .modal-content",
+        "warranty_details_root": "app-warranty-details, .details-container, app-left-panel",
+        "warranty_status": "#warrantyStatus .warrantyStatus, .warrantyStatus",
+        "info_item": ".info-item",
+        "cookie_accept": "#onetrust-accept-btn-handler",
+        "cookie_banner": "#onetrust-banner-sdk",
+        "captcha_indicator": "iframe[src*='recaptcha/enterprise/bframe' i], iframe[src*='recaptcha/api2/bframe' i], iframe[title*='recaptcha challenge' i], iframe[src*='hcaptcha' i], iframe[src*='turnstile' i], .h-captcha, #sec-if-cpt-container, #px-captcha, #challenge-running, #cf-challenge-running"
+      },
+      "api_endpoints": {
+        "search_result": "/wcc-services/searchresult/",
+        "warranty_specs": "/wcc-services/profile/devices/warranty/specs"
+      }
+    },
+    "Acer": {
+      "enabled": true,
+      "url": "https://apn.acer.co.in/Acer/WarrantyValidation",
+      "date_format": "%d/%m/%Y",
+      "selectors": {
+        "serial_input": "#serialno, input[name='serial_no'], input[name='support'], input.search-box__input",
+        "submit_button": ".serialnobtn",
+        "snid_input": "",
+        "error_message": ".SerialNoErrormessage, #error_msgs, .support-dm__label",
+        "warranty_container": "#cbd, #ECCustomerViewPartialviewdiv, #warrantyContainer",
+        "cookie_accept": "#onetrust-accept-btn-handler",
+        "cookie_banner": "#onetrust-banner-sdk",
+        "captcha_indicator": "iframe[src*='recaptcha/api2/bframe' i], iframe[src*='hcaptcha' i], iframe[src*='turnstile' i], .h-captcha, #sec-if-cpt-container, #px-captcha, #challenge-running, #cf-challenge-running"
+      },
+      "api_endpoints": {
+        "warranty_validation_details": "/Acer/WarrantyValidationDetails",
+        "support_find": "/in-en/api/support/find",
+        "query_warranty": "/in-en/microService/queryWarranty"
+      }
+    },
+    "Apple": {
+      "enabled": true,
+      "url": "https://checkcoverage.apple.com/",
+      "date_format": "%B %d, %Y",
+      "selectors": {
+        "serial_input": "#serial-number-input",
+        "submit_button": "button.sign-in-button[type='submit'], button[type='submit']",
+        "captcha_input": "#captcha-input",
+        "captcha_image": "img.captcha-image, img.form-captcha-image",
+        "captcha_error": "#captcha-input_error, .form-message-wrapper",
+        "captcha_indicator": "#captcha-input, img.captcha-image, iframe[src*='captcha' i]",
+        "error_message": "#serial-number-input_error, .form-message-wrapper, [role='alert']"
+      },
+      "api_endpoints": {
+        "captcha": "/api/v1/captcha",
+        "captcha_validate": "/api/v1/captchaValidate"
+      }
+    }
+  }
+}

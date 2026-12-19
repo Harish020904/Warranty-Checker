@@ -1,0 +1,30 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# PyInstaller / MSI / EXE build & release artifacts (rebuild via: python installer/build_all.py)
+build/
+dist/
+dist_*/
+releases/
+installer/build/
+installer/qa_logs/
+installer/qa_source*/
+*.msi
+*.wixpdb
+
+# External reference books / large local PDFs
+Books/
+
+# Runtime outputs, logs, and checkpoints
+*.log
+warranty_checkpoint.json
+*_warranty_results.csv
+
+# IDE / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

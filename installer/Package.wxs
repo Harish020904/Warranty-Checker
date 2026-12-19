@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+    Name="Bulk Warranty Checker"
+    Language="1033"
+    Version="0.1.0.0"
+    Manufacturer="Bulk Warranty Checker"
+    UpgradeCode="{7E4A6D12-5B39-4C81-9F2A-118C4E5D90A1}"
+    Scope="perMachine"
+    InstallerVersion="500"
+    Compressed="yes">
+
+    <SummaryInformation
+      Description="Bulk Warranty Checker 0.1.0 Windows 11 x64 Installer"
+      Comments="Installer,MSI,Database"
+      Keywords="Installer,MSI,Database,WarrantyChecker" />
+
+    <MajorUpgrade
+      DowngradeErrorMessage="A newer version of [ProductName] is already installed."
+      Schedule="afterInstallInitialize" />
+
+    <Property Id="WIN_BUILD_NUM" Value="0">
+      <RegistrySearch
+        Id="FindCurrentBuildNumber"
+        Root="HKLM"
+        Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+        Name="CurrentBuildNumber"
+        Type="raw" />
+    </Property>
+
+    <Launch
+      Condition="Installed OR (VersionNT64 AND WIN_BUILD_NUM &gt;= 22000)"
+      Message="[ProductName] requires 64-bit Windows 11 (Build 22000 or later)." />
+
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <Icon Id="WarrantyCheckerIcon" SourceFile="assets\WarrantyChecker.ico" />
+
+    <!-- Standard MSI QA properties (MSI-Packaging-Book.pdf pp. 185-187) -->
+    <Property Id="ARPNOMODIFY" Value="0" />
+    <Property Id="ARPNOREMOVE" Value="0" />
+    <Property Id="ARPNOREPAIR" Value="0" />
+    <Property Id="ARPPRODUCTICON" Value="WarrantyCheckerIcon" />
+    <Property Id="ARPCOMMENTS" Value="Bulk warranty lookup desktop utility with bundled Chromium runtime." />
+    <Property Id="REBOOT" Value="ReallySuppress" />
+    <Property Id="ROOTDRIVE" Value="C:\" />
+    <Property Id="MSIDISABLERMRESTART" Value="0" />
+    <Property Id="MSIRMSHUTDOWN" Value="2" />
+    <Property Id="MSIRESTARTMANAGERCONTROL" Value="Disable" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Bulk Warranty Checker" />
+    </StandardDirectory>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="StartMenuAppFolder" Name="Bulk Warranty Checker" />
+    </StandardDirectory>
+
+    <StandardDirectory Id="DesktopFolder" />
+
+    <FeatureRef Id="MainProductFeature" />
+  </Package>
+</Wix>

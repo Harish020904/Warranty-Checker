@@ -1,0 +1,1184 @@
+{
+  "counts": {
+    "total_pes": 48,
+    "first_party_pes": 2,
+    "third_party_pes": 46,
+    "parse_errors": 0
+  },
+  "missing_targets": [],
+  "manifests": {
+    "dist/WarrantyChecker/WarrantyChecker.exe": "asInvoker",
+    "releases/BulkWarrantyChecker-0.1.0-Setup.exe": "asInvoker"
+  },
+  "checks": {
+    "CHK-BIN-01": {
+      "status": "PASS",
+      "first_party_pass": 2,
+      "first_party_fail": 0,
+      "third_party_pass": 46,
+      "third_party_fail": 0,
+      "failures": []
+    },
+    "CHK-BIN-02": {
+      "status": "FAIL",
+      "first_party_total": 2,
+      "first_party_pass": 1,
+      "first_party_fail": 1,
+      "third_party_total": 46,
+      "third_party_pass": 19,
+      "third_party_fail": 27,
+      "failures": [
+        {
+          "path": "releases/BulkWarrantyChecker-0.1.0-Setup.exe",
+          "party": "first_party",
+          "role": "installer_exe",
+          "arch": "x86",
+          "dll_characteristics": "0x8140"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_asyncio.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_bz2.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_ctypes.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_decimal.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_hashlib.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_lzma.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_multiprocessing.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_overlapped.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_queue.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_socket.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_ssl.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_tkinter.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/_wmi.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/greenlet/_greenlet.cp313-win_amd64.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/libcrypto-3.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/libffi-8.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/libssl-3.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/ms-playwright/ffmpeg-1013/ffmpeg-win64.exe",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/ms-playwright/winldd-1007/PrintDeps.exe",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x8160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/playwright/driver/node.exe",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x8160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/pyexpat.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/python313.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/select.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/tcl86t.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/tk86t.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/unicodedata.pyd",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        },
+        {
+          "path": "dist/WarrantyChecker/_internal/zlib1.dll",
+          "party": "third_party",
+          "role": "bundled_internal",
+          "arch": "x64",
+          "dll_characteristics": "0x0160"
+        }
+      ]
+    },
+    "CHK-BIN-03": {
+      "status": "PASS",
+      "failures": []
+    },
+    "CHK-BIN-05": {
+      "status": "PASS",
+      "failures": []
+    }
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\WarrantyChecker.exe",
+      "relative_path": "dist/WarrantyChecker/WarrantyChecker.exe",
+      "party": "first_party",
+      "role": "app_exe",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_asyncio.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_asyncio.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_asyncio.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_bz2.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_bz2.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_bz2.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_ctypes.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_ctypes.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_ctypes.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_decimal.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_decimal.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_decimal.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_hashlib.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_hashlib.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_hashlib.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_lzma.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_lzma.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_lzma.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_multiprocessing.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_multiprocessing.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_multiprocessing.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_overlapped.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_overlapped.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_overlapped.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_queue.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_queue.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_queue.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_socket.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_socket.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_socket.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_ssl.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_ssl.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_ssl.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_tkinter.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_tkinter.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_tkinter.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\_wmi.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/_wmi.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\_wmi.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\chrome_elf.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/chrome_elf.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome_elf.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\greenlet\\_greenlet.cp313-win_amd64.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/greenlet/_greenlet.cp313-win_amd64.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\libcrypto-3.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/libcrypto-3.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\libcrypto-3.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\libffi-8.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/libffi-8.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\libssl-3.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/libssl-3.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\libssl-3.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome_elf.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome_elf.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome_elf.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome_proxy.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome_proxy.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome_proxy.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome_pwa_launcher.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome_pwa_launcher.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome_pwa_launcher.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\chrome_wer.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/chrome_wer.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "chrome_wer.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\D3DCompiler_47.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/D3DCompiler_47.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D3DCompiler_47.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\dxcompiler.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/dxcompiler.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "dxcompiler.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\elevated_tracing_service.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/elevated_tracing_service.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "elevated_tracing_service.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\elevation_service.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/elevation_service.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "elevation_service.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\libEGL.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/libEGL.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "libEGL.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\libGLESv2.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/libGLESv2.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "libGLESv2.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\notification_helper.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/notification_helper.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "notification_helper.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\setup.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/setup.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0xc160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "setup.exe.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\vk_swiftshader.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/vk_swiftshader.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "vk_swiftshader.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\chromium-1255\\chrome-win64\\vulkan-1.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/chromium-1255/chrome-win64/vulkan-1.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "vulkan-1.dll.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\ffmpeg-1013\\ffmpeg-win64.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/ffmpeg-1013/ffmpeg-win64.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\ms-playwright\\winldd-1007\\PrintDeps.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/ms-playwright/winldd-1007/PrintDeps.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x8160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "C:\\a\\playwright-browsers\\playwright-browsers\\browser_patches\\winldd\\x64\\Release\\PrintDeps.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\playwright\\driver\\node.exe",
+      "relative_path": "dist/WarrantyChecker/_internal/playwright/driver/node.exe",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x8160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "c:\\ws\\out\\Release\\node.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\pyexpat.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/pyexpat.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\pyexpat.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\python313.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/python313.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\python313.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\select.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/select.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\select.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\tcl86t.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/tcl86t.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\tk86t.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/tk86t.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\unicodedata.pyd",
+      "relative_path": "dist/WarrantyChecker/_internal/unicodedata.pyd",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\1\\b\\bin\\amd64\\unicodedata.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\VCRUNTIME140.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/VCRUNTIME140.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\_work\\1\\s\\binaries\\amd64ret\\bin\\amd64\\\\vcruntime140.amd64.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\VCRUNTIME140_1.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/VCRUNTIME140_1.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x4160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": true,
+      "wx_sections": [],
+      "pdb_paths": [
+        "D:\\a\\_work\\1\\s\\binaries\\amd64ret\\bin\\amd64\\\\vcruntime140_1.amd64.pdb"
+      ],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\dist\\WarrantyChecker\\_internal\\zlib1.dll",
+      "relative_path": "dist/WarrantyChecker/_internal/zlib1.dll",
+      "party": "third_party",
+      "role": "bundled_internal",
+      "arch": "x64",
+      "is_64bit": true,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x0160",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": null,
+      "parse_error": null
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Desktop\\Warranty_checker\\releases\\BulkWarrantyChecker-0.1.0-Setup.exe",
+      "relative_path": "releases/BulkWarrantyChecker-0.1.0-Setup.exe",
+      "party": "first_party",
+      "role": "installer_exe",
+      "arch": "x86",
+      "is_64bit": false,
+      "is_managed_il_only": false,
+      "dll_characteristics": "0x8140",
+      "bin_01_pass": true,
+      "bin_01_missing": [],
+      "guard_cf": false,
+      "wx_sections": [],
+      "pdb_paths": [],
+      "personal_path_leaks": [],
+      "requested_execution_level": "asInvoker",
+      "parse_error": null
+    }
+  ]
+}

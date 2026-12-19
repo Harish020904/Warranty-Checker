@@ -1,0 +1,4 @@
+06855c8a7db8b3a5df1c96e1487a6b9f3c609e43655c449762507529615669b0  releases/BulkWarrantyChecker-0.1.0.msi
+0f27692d28ec2b08f5398f546c23879c163ad811aeab2459f34b28d861f25b0c  releases/BulkWarrantyChecker-0.1.0-Setup.exe
+57bb83d8918260455db68f6cabfbd07436c7da864097c20c23ece9a71739898b  releases/BulkWarrantyChecker-0.1.0-Portable.zip
+67fc05ffdc7cf92a4cc4c1848cad9c3ab416e315131dc82d1c7781c0438776ff  dist/WarrantyChecker/WarrantyChecker.exe

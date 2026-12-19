@@ -1,0 +1,34 @@
+{
+  "product_name": "Bulk Warranty Checker",
+  "version": "0.1.0",
+  "publisher": "UNKNOWN",
+  "publisher_note": "TBD — configure legal publisher / Authenticode Subject CN/O before release signing",
+  "repository": "https://gitlab.com/nothing-intresting/warranty-checker-for-it-teams",
+  "download_url": "https://gitlab.com/nothing-intresting/warranty-checker-for-it-teams/-/releases",
+  "license": "UNKNOWN",
+  "cert_expiry_min_days": 60,
+  "artifacts": [
+    "releases/BulkWarrantyChecker-0.1.0.msi",
+    "releases/BulkWarrantyChecker-0.1.0-Setup.exe",
+    "releases/BulkWarrantyChecker-0.1.0-Portable.zip",
+    "dist/WarrantyChecker/WarrantyChecker.exe"
+  ],
+  "thresholds": {
+    "cert_expiry_min_days": 60,
+    "min_rsa_key_bits": 3072,
+    "min_ecc_key_bits": 256,
+    "allowed_tls_min": "1.2",
+    "max_high_critical_vulns": 0,
+    "max_sast_high_critical": 0,
+    "max_binskim_errors": 0
+  },
+  "na_checks": {
+    "CHK-PKG-05": "Bulk Warranty Checker installs no Windows service, kernel driver, or scheduled task.",
+    "CHK-PKG-09": "Bulk Warranty Checker has no auto-update mechanism in the application or installers."
+  },
+  "ci": {
+    "workflow": ".github/workflows/security.yml",
+    "release_environment": "release",
+    "tag_pattern": "refs/tags/v*"
+  }
+}
