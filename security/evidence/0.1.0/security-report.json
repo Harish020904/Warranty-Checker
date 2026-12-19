@@ -1,8 +1,8 @@
 {
     "product":  "Bulk Warranty Checker",
     "version":  "0.1.0",
-    "generated_utc":  "2026-12-19T10:06:26Z",
-    "commit":  "NO-COMMITS",
+    "generated_utc":  "2026-12-19T12:27:59Z",
+    "commit":  "4213ae9",
     "runner":  "local/NTSHO0006875",
     "tier_scope":  "all",
     "config_error":  null,
@@ -430,7 +430,7 @@
                        "tier":  1,
                        "status":  "FAIL",
                        "evidence":  "",
-                       "notes":  "Exception: The remote server returned an error: (403) Forbidden."
+                       "notes":  "Exception: The remote server returned an error: (404) Not Found."
                    },
                    {
                        "id":  "CHK-DIST-02",
@@ -438,7 +438,7 @@
                        "tier":  1,
                        "status":  "FAIL",
                        "evidence":  "",
-                       "notes":  "Exception: The remote server returned an error: (403) Forbidden."
+                       "notes":  "Exception: The request was aborted: The connection was closed unexpectedly."
                    },
                    {
                        "id":  "CHK-DIST-03",

@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "publisher": "UNKNOWN",
   "publisher_note": "TBD — configure legal publisher / Authenticode Subject CN/O before release signing",
-  "repository": "https://gitlab.com/nothing-intresting/warranty-checker-for-it-teams",
-  "download_url": "https://gitlab.com/nothing-intresting/warranty-checker-for-it-teams/-/releases",
+  "repository": "Harish020904/Warranty-Checker",
+  "download_url": "https://github.com/Harish020904/Warranty-Checker/releases",
   "license": "UNKNOWN",
   "cert_expiry_min_days": 60,
   "artifacts": [

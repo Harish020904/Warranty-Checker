@@ -38,7 +38,7 @@ flowchart LR
 
 ## Install
 
-Download releases from the [GitLab Releases](https://gitlab.com/nothing-intresting/warranty-checker-for-it-teams/-/releases) page once published (`v0.1.0` target — see [Verification Guide](docs/security/VERIFY.md)):
+Download releases from [GitHub Releases](https://github.com/Harish020904/Warranty-Checker/releases) once published (`v0.1.0` — see [Official Page](https://harish020904.github.io/Warranty-Checker/) and [Verification Guide](docs/security/VERIFY.md)):
 
 - **Windows Installer:** `BulkWarrantyChecker-0.1.0.msi` (silent: `msiexec /i BulkWarrantyChecker-0.1.0.msi /qn`)
 - **Setup Wizard:** `BulkWarrantyChecker-0.1.0-Setup.exe` (silent: `BulkWarrantyChecker-0.1.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`)

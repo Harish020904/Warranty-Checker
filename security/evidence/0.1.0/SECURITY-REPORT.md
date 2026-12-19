@@ -1,5 +1,5 @@
 # Security Report — Bulk Warranty Checker 0.1.0
-Generated: 2026-12-19T10:06:26Z | Commit: NO-COMMITS | Runner: local/NTSHO0006875
+Generated: 2026-12-19T12:27:59Z | Commit: 4213ae9 | Runner: local/NTSHO0006875
 
 ## Result
 Claim level: L0
@@ -67,8 +67,8 @@ Tier 1: 6/26   Tier 2: 5/19   Manual pending: 9
 | CHK-MAL-01 | 1 | NOT RUN | security/evidence/0.1.0/defender-scan.log | MpCmdRun.exe failed with hr=0x80004005 (WinDefend service is Stopped; Defender scanning disabled on host) |
 | CHK-MAL-02 | 2 | MANUAL | - | Pending clean Windows VM download test with SmartScreen enabled and Digital Signatures screenshot |
 | CHK-MAL-03 | 2 | MANUAL | security/waivers.md | Conditional manual portal submission if CHK-MAL-01 or users report Defender/SmartScreen false-positive flags |
-| CHK-DIST-01 | 1 | FAIL | - | Exception: The remote server returned an error: (403) Forbidden. |
-| CHK-DIST-02 | 1 | FAIL | - | Exception: The remote server returned an error: (403) Forbidden. |
+| CHK-DIST-01 | 1 | FAIL | - | Exception: The remote server returned an error: (404) Not Found. |
+| CHK-DIST-02 | 1 | FAIL | - | Exception: The request was aborted: The connection was closed unexpectedly. |
 | CHK-DIST-03 | 2 | PASS | docs/security/VERIFY.md | All 4 verification topics present (Digital Signatures tab, signer name, Get-FileHash, gh attestation verify) |
 | CHK-EXT-01 | 3 | MANUAL | - | MANUAL (not obtained): no issued Common Criteria (ISO/IEC 15408) / IC3S certificate/report in security/evidence/external/ |
 | CHK-EXT-02 | 3 | MANUAL | - | MANUAL (not obtained): no issued STQC (MeitY) certificate/report in security/evidence/external/ |
@@ -105,8 +105,8 @@ Tier 1: 6/26   Tier 2: 5/19   Manual pending: 9
 - **CHK-RUN-04** (`RUN-04`, Tier 2, **NOT RUN**): Per-user runtime data directory 'C:\Users\Administrator\AppData\Local\Bulk Warranty Checker' does not exist yet *Fix:* Install required tool / supply required evidence and re-run.
 - **CHK-RUN-05** (`RUN-05`, Tier 2, **NOT RUN**): Standard (non-admin) user runtime execution test not recorded at security/evidence/0.1.0/run-05-standard-user.json *Fix:* Install required tool / supply required evidence and re-run.
 - **CHK-MAL-01** (`MAL-01`, Tier 1, **NOT RUN**): MpCmdRun.exe failed with hr=0x80004005 (WinDefend service is Stopped; Defender scanning disabled on host) *Fix:* Install required tool / supply required evidence and re-run.
-- **CHK-DIST-01** (`DIST-01`, Tier 1, **FAIL**): Exception: The remote server returned an error: (403) Forbidden. *Fix:* Resolve gap described in output and re-run.
-- **CHK-DIST-02** (`DIST-02`, Tier 1, **FAIL**): Exception: The remote server returned an error: (403) Forbidden. *Fix:* Resolve gap described in output and re-run.
+- **CHK-DIST-01** (`DIST-01`, Tier 1, **FAIL**): Exception: The remote server returned an error: (404) Not Found. *Fix:* Resolve gap described in output and re-run.
+- **CHK-DIST-02** (`DIST-02`, Tier 1, **FAIL**): Exception: The request was aborted: The connection was closed unexpectedly. *Fix:* Resolve gap described in output and re-run.
 
 ## Waivers in effect
 None.
